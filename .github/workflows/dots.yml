@@ -2,7 +2,7 @@ name: update the dots
 
 on:
   schedule:
-    - cron: "45 6 * * 1" # mondays, 12:15 IST
+        - cron: "45 6 * * *" # every day, 12:15 IST
   workflow_dispatch:
 
 permissions:
